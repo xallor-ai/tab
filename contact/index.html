@@ -3,31 +3,67 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>联系我们 | xallor</title>
-    <meta name="description" content="xallor 产品支持与反馈渠道" />
+    <title>联系我们 | Tab</title>
+    <meta name="description" content="Tab 产品支持与反馈渠道" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
-    <main class="wrap">
-      <nav class="top">
-        <a href="../">首页</a>
-        <a href="../privacy/">隐私政策</a>
-        <a href="../help/">帮助</a>
-      </nav>
-      <p class="eyebrow">xallor</p>
-      <h1>联系我们</h1>
-      <p class="lead">产品支持与反馈</p>
-      <p>
-        请发送邮件至
-        <a href="mailto:support@xallor.com">support@xallor.com</a>。
-      </p>
-      <p>
-        也可先查看
-        <a href="../help/">帮助</a>
-        与
-        <a href="../privacy/">隐私政策</a>。
-      </p>
-      <p class="meta">正式产品站：<a href="https://tab.xallor.com/contact">tab.xallor.com/contact</a></p>
-    </main>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="site-header-inner">
+          <a class="brand-link" href="../">
+            <img src="../icon-mark.svg" alt="" />
+            <span>XallorTab</span>
+          </a>
+          <nav class="site-nav" aria-label="主导航">
+            <a href="../">首页</a>
+            <a href="../privacy/">隐私</a>
+            <a href="../help/">帮助</a>
+            <a class="is-active" href="../contact/">联系我们</a>
+            <a href="../terms/">服务条款</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="site-main">
+        <div class="page-hero">
+          <div class="page-hero-inner">
+            <h1>联系我们</h1>
+            <p>欢迎写信告诉我们</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="site-panel">
+            <p class="label">产品支持与反馈</p>
+            <a class="email" href="mailto:support@xallor.com">support@xallor.com</a>
+            <p class="hint">我们会在若干工作日内回复。</p>
+            <a class="privacy-link" href="../privacy/">查看隐私政策 →</a>
+          </div>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer-inner">
+          <p class="footer-meta">
+            <span>© 2026 xallor</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">京ICP备2026047213号-1</a>
+            <span class="dot" aria-hidden="true">·</span>
+            <a href="https://beian.mps.gov.cn/#/query/webSearch?code=11011402056792" target="_blank" rel="noreferrer">
+              <img src="../beian-gongan.png" alt="" width="14" height="14" />
+              京公网安备11011402056792号
+            </a>
+          </p>
+          <nav class="footer-nav" aria-label="页脚">
+            <a href="../terms/">服务条款</a>
+            <a href="../help/">帮助</a>
+            <a href="../contact/">联系我们</a>
+            <a href="../privacy/">隐私</a>
+            <span>support@xallor.com</span>
+          </nav>
+        </div>
+      </footer>
+    </div>
   </body>
 </html>

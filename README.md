@@ -2,20 +2,20 @@
 
 Chrome / Edge 商店用的公开法律与支持页（GitHub Pages）。
 
-主站 `tab.xallor.com` 部署在国内机房时，商店审核爬虫可能超时；本仓库提供境外可访问镜像。
+版式与文案对齐 `tab.xallor.com`（`apps/tab-site`），作为境外可访问镜像。主站仍部署在国内 ECS。
 
 ## URLs
 
-- Home: https://xallor-ai.github.io/store-legal/
-- Privacy: https://xallor-ai.github.io/store-legal/privacy/
-- Help / Support: https://xallor-ai.github.io/store-legal/help/
-- Contact: https://xallor-ai.github.io/store-legal/contact/
-- Terms: https://xallor-ai.github.io/store-legal/terms/
+| 页面 | URL |
+|------|-----|
+| 首页 | https://xallor-ai.github.io/store-legal/ |
+| 隐私政策 | https://xallor-ai.github.io/store-legal/privacy/ |
+| 帮助 / Support | https://xallor-ai.github.io/store-legal/help/ |
+| 联系我们 | https://xallor-ai.github.io/store-legal/contact/ |
+| 服务条款 | https://xallor-ai.github.io/store-legal/terms/ |
 
 ## Chrome Web Store 填写
 
-| 字段 | 值 |
-|------|-----|
-| Privacy policy URL | `https://xallor-ai.github.io/store-legal/privacy/` |
-| Homepage URL | `https://xallor-ai.github.io/store-legal/` |
-| Support URL | `https://xallor-ai.github.io/store-legal/help/` |
+- Privacy policy URL: `https://xallor-ai.github.io/store-legal/privacy/`
+- Homepage URL: `https://xallor-ai.github.io/store-legal/`
+- Support URL: `https://xallor-ai.github.io/store-legal/help/`

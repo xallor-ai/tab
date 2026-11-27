@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="181 189 662 662" fill="none" role="img" aria-label="Tab">
+  <title>Tab</title>
+  <defs>
+    <linearGradient id="gBlue" x1="250" y1="780" x2="420" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C63FD"/>
+      <stop offset="55%" stop-color="#3D78FF"/>
+      <stop offset="100%" stop-color="#8195FC"/>
+    </linearGradient>
+    <linearGradient id="gPurple" x1="560" y1="760" x2="790" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94AAFC"/>
+      <stop offset="45%" stop-color="#C8B8FC"/>
+      <stop offset="100%" stop-color="#E8C2FB"/>
+    </linearGradient>
+  </defs>
+  <circle cx="264.00" cy="274.00" r="23.00" fill="#2362FB"/>
+  <circle cx="351.00" cy="274.00" r="23.00" fill="#6D97FD"/>
+  <circle cx="439.00" cy="274.00" r="23.00" fill="#D29FFB"/>
+  <path d="M 324.00 356.00 L 375.48 356.00 A 56.00 56.00 0 0 1 428.78 394.83 L 531.89 714.83 A 56.00 56.00 0 0 1 478.59 788.00 L 324.00 788.00 A 104.00 104.00 0 0 1 220.00 684.00 L 220.00 460.00 A 104.00 104.00 0 0 1 324.00 356.00 Z" fill="url(#gBlue)"/>
+  <path d="M 536.18 320.00 L 698.00 320.00 A 104.00 104.00 0 0 1 802.00 424.00 L 802.00 684.00 A 104.00 104.00 0 0 1 698.00 788.00 L 698.00 788.00 A 12.00 12.00 0 0 1 686.00 776.00 L 686.00 550.00 A 64.00 64.00 0 0 0 622.00 486.00 L 559.41 486.00 A 64.00 64.00 0 0 1 498.49 441.63 L 482.88 393.17 A 56.00 56.00 0 0 1 536.18 320.00 Z" fill="url(#gPurple)"/>
+</svg>

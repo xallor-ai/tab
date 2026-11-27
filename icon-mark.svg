@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 245 620 560" fill="none" role="img" aria-label="XallorTab">
+  <title>XallorTab</title>
+  <defs>
+    <linearGradient id="gBlue" x1="250" y1="780" x2="420" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C63FD"/>
+      <stop offset="55%" stop-color="#3D78FF"/>
+      <stop offset="100%" stop-color="#8195FC"/>
+    </linearGradient>
+    <linearGradient id="gPurple" x1="560" y1="760" x2="790" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94AAFC"/>
+      <stop offset="45%" stop-color="#C8B8FC"/>
+      <stop offset="100%" stop-color="#E8C2FB"/>
+    </linearGradient>
+  </defs>
+  <circle cx="264" cy="274" r="23" fill="#2362FB"/>
+  <circle cx="351" cy="274" r="23" fill="#6D97FD"/>
+  <circle cx="439" cy="274" r="23" fill="#D29FFB"/>
+  <path
+    fill="url(#gBlue)"
+    d="M 324 356 L 375.48 356 A 56 56 0 0 1 428.78 394.83 L 531.89 714.83 A 56 56 0 0 1 478.59 788 L 324 788 A 104 104 0 0 1 220 684 L 220 460 A 104 104 0 0 1 324 356 Z"
+  />
+  <path
+    fill="url(#gPurple)"
+    d="M 536.18 320 L 698 320 A 104 104 0 0 1 802 424 L 802 684 A 104 104 0 0 1 698 788 L 698 788 A 12 12 0 0 1 686 776 L 686 550 A 64 64 0 0 0 622 486 L 559.41 486 A 64 64 0 0 1 498.49 441.63 L 482.88 393.17 A 56 56 0 0 1 536.18 320 Z"
+  />
+</svg>
