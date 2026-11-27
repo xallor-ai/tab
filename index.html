@@ -11,11 +11,7 @@
   <body>
     <div class="site-shell">
       <header class="site-header">
-        <div class="site-header-inner">
-          <a class="brand-link" href="./">
-            <img src="./icon-mark.svg" alt="" />
-            <span>XallorTab</span>
-          </a>
+        <div class="site-header-inner site-header-inner--nav-only">
           <nav class="site-nav" aria-label="主导航">
             <a class="is-active" href="./">首页</a>
             <a href="https://tab.xallor.com/install">安装</a>
@@ -31,7 +27,7 @@
           <div class="home-grid">
             <div class="home-copy">
               <h1 class="home-title">
-                <img src="./icon-mark.svg" alt="" />
+                <img src="./icon-mark.svg" alt="" width="48" height="48" />
                 <span>XallorTab</span>
               </h1>
               <p class="home-tagline">让每一次打开，都回到喜欢的风景</p>
@@ -41,21 +37,20 @@
               </div>
             </div>
 
-            <div class="home-preview">
+            <div class="home-preview" aria-hidden="false">
               <div class="home-preview-glow-a" aria-hidden="true"></div>
               <div class="home-preview-glow-b" aria-hidden="true"></div>
               <div class="home-preview-shadow" aria-hidden="true"></div>
-              <div class="home-preview-float">
-                <img
-                  src="./hero-laptop.webp"
-                  alt="XallorTab 新标签页在笔记本上的预览：搜索、壁纸与底部 Dock"
-                  width="1524"
-                  height="929"
-                  decoding="async"
-                  fetchpriority="high"
-                  draggable="false"
-                />
-              </div>
+              <img
+                class="home-preview-img"
+                src="./hero-laptop.webp"
+                alt="XallorTab 新标签页在笔记本上的预览：搜索、壁纸与底部 Dock"
+                width="1524"
+                height="929"
+                decoding="async"
+                fetchpriority="high"
+                draggable="false"
+              />
             </div>
           </div>
         </section>
