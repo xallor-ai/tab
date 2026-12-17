@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>隐私政策 | Tab</title>
+    <title>隐私政策 | XallorTab</title>
     <meta name="description" content="Tab 扩展与 tab.xallor.com 的隐私政策" />
+    <link rel="canonical" href="https://tab.xallor.com/privacy" />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
     <link rel="stylesheet" href="../styles.css" />
   </head>
@@ -14,7 +15,7 @@
         <div class="site-header-inner site-header-inner--nav-only">
           <nav class="site-nav" aria-label="主导航">
             <a href="../">首页</a>
-            <a href="https://tab.xallor.com/install">安装</a>
+            <a href="../#install">安装</a>
             <a href="../help/">帮助</a>
             <a class="is-active" href="../privacy/">隐私</a>
           </nav>
@@ -25,12 +26,12 @@
         <div class="page-hero">
           <div class="page-hero-inner">
             <h1>隐私政策</h1>
-            <p>最后更新：2026-09-17</p>
+            <p>最后更新：2026-12-05</p>
           </div>
         </div>
         <article class="content prose-legal">
           <p>
-            本政策适用于 xallor Tab（「Tab」）浏览器扩展（含 Chrome、Microsoft Edge 等渠道）及配套网站
+            本政策适用于 xallor Tab（「Tab」）浏览器扩展（含 Chrome、Microsoft Edge、Firefox 渠道）及配套网站
             tab.xallor.com。
           </p>
 
@@ -40,9 +41,29 @@
           </p>
           <p>
             <strong>同步数据：</strong>若你登录账户，桌面布局、隐藏空间、搜索引擎偏好、界面设置、壁纸选择等内容会保存到
-            xallor 云端，以便在你的设备间保持一致。未登录时，这些内容只保存在本机，不会上传。若你开启 AI
-            聊天的云备份，相关内容会加密后保存到云端。
+            xallor 云端，以便在你的设备间保持一致。同步文档还包含版本和设备标识，用于数据恢复与同步记录。
+            未登录时，这些桌面与偏好文档只保存在本机，不会上传。当前首发版本不开放 Agent 和侧边市场。
           </p>
+          <p>
+            <strong>设备与使用信息：</strong>服务可记录操作系统、浏览器类别、设备短标签、活跃日期，以及请求状态、耗时等诊断信息，
+            用于会话设备展示、活跃统计和排错。设备短标签来自本机设备标识，不表示匿名身份。
+            Web 和 Chromium 渠道保留现有设备与使用信息处理方式。
+          </p>
+
+          <h2>Firefox 的技术数据选择</h2>
+          <p>
+            Firefox 版本将技术与交互数据声明为可选项。你可在 Firefox 的扩展管理页面，打开本扩展的“权限与数据”，
+            调整技术与交互数据开关。拒绝或撤销后，新请求不再额外采集设备字段、活跃统计、可选访问日志和同步诊断；
+            不会因此退出账户或停用业务同步。此前已保存的信息不会仅因关闭开关而自动删除。
+          </p>
+          <p>
+            账户认证、会话有效期及你主动同步的桌面、偏好、壁纸等内容仍按上述用途处理。
+            浏览器的网络请求本身可能携带 IP、User-Agent 等信息；该开关不代表网络服务商或服务基础设施不再处理任何连接信息。
+          </p>
+
+          <h2>官网访问与商店点击统计</h2>
+          <p>官网启用统计时，会在打开产品页面或点击商店按钮时，向 xallor 发送一次计数请求。按天汇总的字段包括页面、语言、商店、按钮位置，以及预先定义的活动和来源类别。统计请求不携带账户凭据，不设置统计 Cookie 或访客标识，也不把计数与账户关联。密码重置页不发送此类请求。</p>
+          <p>统计请求不发送完整网址、查询字符串或来源网址。已识别的活动参数可随 Chrome 商店链接传递。服务端短时使用网络地址派生的限流值来防止滥用；网络与网关访问日志由部署配置决定，与汇总计数分开。浏览器启用 Do Not Track 或 Global Privacy Control 时，官网不发送计数请求。可在<a href="https://tab.xallor.com/privacy">主站隐私页</a>设置统计偏好，选择只保存在本浏览器。本镜像不发送上述计数请求。</p>
 
           <h2>我们不收集什么</h2>
           <p>我们不收集你的浏览历史，也不会在后台读取书签或其它网站上的内容。</p>
