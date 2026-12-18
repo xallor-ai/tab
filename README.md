@@ -1,6 +1,6 @@
 # tab
 
-Chrome / Edge 商店用的公开法律与支持页（GitHub Pages）。
+Chrome / Edge / Firefox 商店用的公开法律与支持页（GitHub Pages）。
 
 版式与文案对齐 `tab.xallor.com`（`apps/tab-site`），作为境外可访问镜像。主站仍部署在国内 ECS。
 

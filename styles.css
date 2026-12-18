@@ -5,8 +5,8 @@
   --color-border: #ebebf0;
   --color-muted: #6e6e73;
   --color-ink: #1d1d1f;
-  --color-soft: #86868b;
-  --color-accent: #5b7cff;
+  --color-soft: var(--color-muted);
+  --color-accent: #1d4ed8;
   --color-glow-blue: #5b7cff2e;
   --color-glow-lavender: #a8a0ff29;
 }
@@ -214,29 +214,37 @@ a {
   }
 }
 
-.home-actions {
-  margin-top: 2rem;
+.store-prompt {
+  margin: 1.75rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
 }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  scroll-margin-top: 5rem;
+}
+
+.store-links a {
+  padding: 0.7rem 1rem;
   border-radius: 999px;
-  padding: 0.75rem 1.5rem;
-  font-size: 1rem;
-  font-weight: 500;
+  background: var(--color-accent);
+  color: white;
+  font-size: 0.9375rem;
+  font-weight: 600;
   text-decoration: none;
 }
 
-.btn-primary {
-  background: #5b7cff;
-  color: #fff;
-  box-shadow: 0 10px 28px -12px rgba(91, 124, 255, 0.7);
+.store-links a:hover {
+  background: #1e40af;
 }
 
-.btn-primary:hover {
-  background: #4d6ef5;
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
 }
 
 .home-preview {
@@ -370,12 +378,9 @@ a {
 }
 
 .prose-legal a {
-  color: #8b9cff;
-  text-decoration: none;
-}
-
-.prose-legal a:hover {
+  color: var(--color-accent);
   text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .site-panel {
@@ -398,13 +403,12 @@ a {
 
 .faq-list summary {
   cursor: pointer;
-  list-style: none;
   font-weight: 500;
   color: var(--color-ink);
 }
 
-.faq-list summary::-webkit-details-marker {
-  display: none;
+.faq-list summary::marker {
+  color: var(--color-accent);
 }
 
 .faq-list p {
